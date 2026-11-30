@@ -1,0 +1,4 @@
+Cycle,Model,Rating_kW,Headroom_kW,ElectricalEfficiency_pct,FuelPerHour,TotalFuel,FuelUnit,FuelHeatInput_LHV_kW,NonElectricalEnergyRate_kW,FuelCost_USD,FuelCost_USD_kWh,DirectCO2_kg,DirectCO2_kg_kWh,MaxDerating_pct,ReserveScreenPass,DutyEvidence,DataStatus
+Otto,Red Power 30 kW gasoline,30,0,24,3.73803880861854,89.712931406845,US gal,125,95,314.174685786771,0.436353730259404,787.679537752099,1.09399935798903,0,0,0,Assumed performance; duty unverified
+Diesel,Rehlko 40REOZK4 3-phase,36,6,30.8782372368728,2.58008037803125,61.92192907275,US gal,97.1558051383059,67.1558051383059,357.413374607913,0.496407464733213,632.222895832778,0.878087355323302,16.6666666666667,1,1,Published prime curve; confirm constant-load duty and site
+Brayton,Capstone C30 HP natural gas,30,0,26,422.175851835464,10132.2204440511,scf,115.384615384615,85.3846153846154,82.5775966190168,0.114691106415301,551.598080974144,0.766108445797422,0,0,0,Published ISO full-load; site/islanding unverified
